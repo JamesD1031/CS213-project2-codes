@@ -1,0 +1,37 @@
+.DS_Store
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+etl/.venv/
+.env
+
+# Local / scratch
+*.session.sql
+postgresql.session.sql
+opengauss.session.sql
+
+# Large datasets / references (not part of code submission)
+IMDb/
+Lec/
+Update-Database/
+
+# Local outputs / logs (keep only final artifacts under etl/out)
+/out/
+etl/out/*
+!etl/out/
+!etl/out/filmdb_update_pg.sql
+!etl/out/filmdb_update_og.sql
+!etl/out/movie_list.csv
+
+# Course-provided / personal notes
+project2-updated.pdf
+GPT对话记录.md
+assets/
+filmdb.sql
+filmdb_schema_analysis.md
+
+# Reports are submitted on the course website
+report*.md
